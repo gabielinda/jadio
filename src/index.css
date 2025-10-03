@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-bg-white:#ffff;
+    --color-grey:#9299AD;
+    --color-lightgrey:#686F82;
+    --color-red:#860D0D;
+    --color-black:#000000;
+    --color-blue:#0A3AA3;
+    --color-lightblue:#3064D5;
+    --color-aqua:#06ABC9;
+    --color-green:#6CEB52;
+    --color-purple:#762FA2;
+    --color-darkpurple:#602584;
+    
+}
+
+.dark {
+   --color-white:#ffff;
+   --color-red:#860D0D;
+   --color-grey:#9299AD;
+   --color-blue:#0A3AA3;
+   --color-lightblue:#3064D5;
+   --color-aqua:#06ABC9;
+   --color-green:#6CEB52;
+   --color-purple:#762FA2;
+   --color-darkpurple:#602584;
+   --color-bg-bluedark:#020817;
+
+   
+}
